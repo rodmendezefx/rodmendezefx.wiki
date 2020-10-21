@@ -3,9 +3,11 @@
 * Modify methods returns
 
 
-`
+***
+
+```
 [Scala]
 class A {
 
 }
-`
+```
