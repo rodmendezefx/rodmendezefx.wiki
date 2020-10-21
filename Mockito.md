@@ -7,7 +7,7 @@
 
 ```
 [Scala]
-class A {
-
+class A(x: Int) {
+  def function(y: Int): Int = x + y
 }
 ```
